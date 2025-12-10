@@ -29,7 +29,7 @@ Next.js App Router / Supabase Auth / Stripe Subscription / shadcn/ui を採用�
 ```
 /
 ├── app/
-│   ├── (marketing)/          
+│   ├── (marketing)/
 │   │   ├── layout.tsx
 │   │   └── page.tsx
 │   ├── (dashboard)/
@@ -166,7 +166,7 @@ npm create cloudflare@latest
 このスターターキットをベースに **AIが自動でSaaSを拡張** できます：
 
 ```
-cursor/agent.md  
+cursor/agent.md
 ```
 
 詳細は [cursor/agent.md](./cursor/agent.md) を参照してください。
